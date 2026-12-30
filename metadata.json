@@ -1,0 +1,6 @@
+{
+  "name": "Shieldmark",
+  "description": "Phishing detection, URL and domain reputation analysis, email and message scam defense, attachment risk inspection, and security reporting platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
